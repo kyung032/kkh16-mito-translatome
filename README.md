@@ -11,6 +11,7 @@ Analysis scripts for reanalysis of publicly available RNA-seq and ribosome profi
 - `09d_assign_natmeta_psites.py`: assign mitochondrial P-sites.
 - `11_nuclear_mitocarta.py` and `11d_nuclear_mitocarta.py`: summarize nuclear MitoCarta gene results.
 - `11g_mitocarta_pathways.py`: analyze selected MitoCarta pathways.
+- `13_figure2.py` and `13_figure2_code/`: analyze mitochondrial coding-sequence P-site distributions.
 - `14c_summarize_oxphos.py`: summarize OXPHOS gene effects by genome and complex.
 
 ## Running the scripts
