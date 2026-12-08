@@ -16,4 +16,4 @@ Analysis scripts for reanalysis of publicly available RNA-seq and ribosome profi
 
 ## Running the scripts
 
-The R scripts require DESeq2. Python analysis scripts use packages including pandas, NumPy and Matplotlib. Input files, paths, and arguments are specified in each script. Some scripts expect the original project directory layout; input paths must be adapted before running. These scripts are an initial selection and do not yet represent a verified end-to-end pipeline.
+The R scripts require DESeq2. Python analysis scripts use packages including pandas, NumPy and Matplotlib. Input files, paths, and arguments are specified in each script. Some scripts expect the original project directory layout; input paths must be adapted before running.
